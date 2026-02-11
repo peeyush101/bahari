@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <!-- FONTAWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <!-- FONTAWESOME -->
+
+    <!-- aos -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+    <!-- aos -->
+
+    <!-- bootstrap -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- bootstrap -->
+
+    <!-- css -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- css -->
+
+    <!-- OWL CSS -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+    <!-- OWL CSS -->
+
+    <!-- google fonts -->
+
+    <!-- google fonts -->
+</head>
+
+<body>
+    <header class="home-navbar">
+        <!-- OFFCANVAS FULLSCREEN MENU -->
+        <div class="offcanvas offcanvas-start w-100" tabindex="-1" id="mainOffcanvas">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title">Menu</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+            </div>
+            <div class="offcanvas-body text-center">
+                <ul class="list-unstyled fs-3">
+                    <li class="mb-3"><a href="#">Rooms</a></li>
+                    <li class="mb-3"><a href="#">Dining</a></li>
+                    <li class="mb-3"><a href="#">Experience</a></li>
+                    <li class="mb-3"><a href="#">Gallery</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- unsticky nav -->
+        <nav class="hero-nav">
+            <div class="container-fluid d-flex align-items-center justify-content-between">
+
+                <!-- Hamburger -->
+                <button class="btn nav-hamburger" data-bs-toggle="offcanvas" data-bs-target="#mainOffcanvas">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+                <!-- Logo -->
+                <div class="hero-logo">
+                    <img src="./img/unsticky logo.png" alt="Logo">
+                </div>
+
+                <!-- Book Now -->
+                <a href="#" class="btn btn-outline-light book-btn">Book Now</a>
+
+            </div>
+        </nav>
+
+
+        <!-- sticky nav -->
+        <nav class="sticky-nav">
+            <div class="container-fluid d-flex align-items-center justify-content-between">
+
+                <!-- Logo -->
+                <div class="sticky-logo">
+                    <img src="./img/sticky logo.png" alt="Logo">
+                </div>
+
+                <!-- Nav Links -->
+                <ul class="sticky-links d-none d-lg-flex">
+                    <li class="dropdown">
+                        <a href="#">Rooms <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu-custom">
+                            <li><a href="#">Suites</a></li>
+                            <li><a href="#">Super Deluxe</a></li>
+                            <li><a href="#">Deluxe</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Dining</a></li>
+                    <li><a href="#">Experience</a></li>
+                    <li><a href="#">Gallery</a></li>
+                </ul>
+
+                <!-- Right -->
+                <div class="d-flex align-items-center gap-3">
+                    <a href="#" class="btn btn-dark book-btn">Book Now</a>
+
+                    <button class="btn nav-hamburger" data-bs-toggle="offcanvas" data-bs-target="#mainOffcanvas">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+
+        <!-- VIDEO BACKGROUND -->
+        <div class="video-bg">
+            <iframe
+                src="https://www.youtube.com/embed/OlbOOzX_fDs?start=1100&autoplay=1&mute=1&loop=1&playlist=OlbOOzX_fDs&controls=0&disablekb=1&fs=0&modestbranding=1&rel=0&iv_load_policy=3&playsinline=1"
+                frameborder="0" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+        </div>
+
+
+        <!-- OVERLAY -->
+        <div class="video-overlay"></div>
+
+        <!-- HERO CONTENT -->
+        <div class="hero-content text-center">
+            <!-- You can add hero text here if needed -->
+        </div>
+
+        <!-- BOTTOM ICON BAR -->
+        <div class="hero-bottom">
+            <div class="container">
+                <div class="row text-center">
+
+                    <div class="col-6 col-md-3">
+                        <a href="#" class="hero-link">
+                            <div class="hero-icon"><img src="./img/rooms logo.png"></div>
+                            <span>Rooms</span>
+                        </a>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <a href="#" class="hero-link">
+                            <div class="hero-icon"><img src="./img/dining logo.png"></div>
+                            <span>Dining</span>
+                        </a>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <a href="#" class="hero-link">
+                            <div class="hero-icon"><img src="./img/experience logo.png"></div>
+                            <span>Experience</span>
+                        </a>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <a href="#" class="hero-link">
+                            <div class="hero-icon"><img src="./img/gallery logo.png"></div>
+                            <span>Gallery</span>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- about section -->
+    <section class="about-section ">
+        <div class="about-header">
+            <img src="./img/about logo.png" alt="barahi pokhara" class="img-fluid">
+            <h5>LAKESIDE, POKHARA</h5>
+            <h1>HOTEL BARAHI POKHARA</h1>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fuga placeat, repellat impedit ex ipsum rem
+                corporis! Tenetur similique eveniet dolores nam culpa dicta earum consequuntur perferendis ipsam alias
+                aperiam incidunt, quia unde sed mollitia quis fugit accusamus aliquid rem molestiae accusantium
+                consequatur repudiandae! Tempore mollitia quis quaerat repellat qui sit consequatur vitae. Facere
+                nostrum laborum exercitationem reiciendis, iusto eaque natus vitae, modi blanditiis a, quisquam
+                perferendis ipsam accusamus. Maiores vero perferendis ipsam dolorum quisquam obcaecati rerum voluptatem,
+                sed illo expedita cum? </p>
+        </div>
+
+        <div class="about-img row mx-0 px-0">
+            <div class="col-md-4 mb-5 mb-xl-0 mx-0 ps-0">
+                <img src="./img/about img1.png" alt="about image 1" class="img-fluid">
+            </div>
+            <div class="col-md-4  mt-lg-5 pt-lg-5 mb-5 mb-xl-0 ">
+                <img src="./img/about img2.png" alt="about image 2" class="img-fluid">
+            </div>
+            <div class="col-md-4 mx-0 pe-0">
+                <img src="./img/about img3.png" alt="about image 3" class="img-fluid">
+            </div>
+        </div>
+    </section>
+    <!-- about section ends -->
+
+
+
+    <!-- rooms section -->
+    <section class="rooms-section">
+
+        <div class="container">
+
+            <!-- Header -->
+            <div class="rooms-header text-center">
+                <h2>ROOMS & SUITES</h2>
+                <p>
+                    Hotel Barahi Pokhara offers three different types of accommodation in Pokhara to suit different
+                    needs.
+                </p>
+                <span>We have 2 Suites, 4 Junior Suites, 56 Super Deluxe & 40 Deluxe rooms</span>
+            </div>
+
+
+            <!-- Carousel Wrapper (for side arrows spacing) -->
+            <div class="rooms-carousel-wrap">
+
+                <!-- arrows -->
+                <button class="room-nav prev"></button>
+                <button class="room-nav next"></button>
+
+
+                <div class="owl-carousel rooms-carousel">
+
+                    <!-- ROOM 1 -->
+                    <div class="room-item">
+
+                        <div class="room-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?q=80&w=1600&auto=format&fit=crop"
+                                class="room-img">
+
+                            <div class="room-details-card">
+                                <div>2 Guests</div>
+                                <div>King or Twin</div>
+                                <div>Balcony View</div>
+                            </div>
+                        </div>
+
+                        <div class="room-content row">
+
+                            <div class="col-lg-7 room-text">
+                                <h3>01. Super Deluxe</h3>
+                                <p>
+                                    Luxurious and stylish, earth tones with natural wood panelling and wooden flooring,
+                                    our spacious Suites have separate living room and bedroom.
+                                </p>
+
+                                <div class="room-actions">
+                                    <a href="#" class="view-link">View Details</a>
+                                    <button class="book-btn">Book Now</button>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-5 amenities">
+                                <h5>Room Amenities</h5>
+
+                                <div class="amenities-list">
+                                    <div><i class="fa fa-tv"></i> TV</div>
+                                    <div><i class="fa fa-glass-cheers"></i> Drinks</div>
+                                    <div><i class="fa fa-tablet-alt"></i> Tablet</div>
+                                    <div>more...</div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- room2 -->
+                    <div class="room-item">
+
+                        <div class="room-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?q=80&w=1600&auto=format&fit=crop"
+                                class="room-img">
+
+                            <div class="room-details-card">
+                                <div>2 Guests</div>
+                                <div>King or Twin</div>
+                                <div>Balcony View</div>
+                            </div>
+                        </div>
+
+                        <div class="room-content row">
+
+                            <div class="col-lg-7 room-text">
+                                <h3>01. Super Deluxe</h3>
+                                <p>
+                                    Luxurious and stylish, earth tones with natural wood panelling and wooden flooring,
+                                    our spacious Suites have separate living room and bedroom.
+                                </p>
+
+                                <div class="room-actions">
+                                    <a href="#" class="view-link">View Details</a>
+                                    <button class="book-btn">Book Now</button>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-5 amenities">
+                                <h5>Room Amenities</h5>
+
+                                <div class="amenities-list">
+                                    <div><i class="fa fa-tv"></i> TV</div>
+                                    <div><i class="fa fa-glass-cheers"></i> Drinks</div>
+                                    <div><i class="fa fa-tablet-alt"></i> Tablet</div>
+                                    <div>more...</div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- rooms section ends -->
+
+
+    <!-- parallex -->
+    <div class="home-page-fixed-bg" style="background-image: url('./img/home\ parallex.png')"></div>
+    <!-- parallex ends -->
+
+
+    <!-- hospitality section -->
+    <section class="hospitality-section">
+
+        <div class="container">
+
+            <div class="row hospitality-wrapper">
+
+                <!-- LEFT IMAGE (sticky) -->
+                <div class="col-lg-6 hospitality-image">
+                    <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?q=80&w=1400&auto=format&fit=crop"
+                        alt="">
+                </div>
+
+
+                <!-- RIGHT CONTENT -->
+                <div class="col-lg-6 hospitality-content">
+
+                    <!-- Block 1 -->
+                    <div class="content-block">
+                        <span class="small-title">OUR HOSPITALITY</span>
+                        <h2>Hospitality Through the Decades</h2>
+
+                        <p>
+                            Hotel Barahi Pokhara opened in 1995 in the heart of Lakeside, Pokhara. Named after
+                            the island temple of Barahi located in Phewa Lake just minutes away, it is one of
+                            the oldest hotels in Pokhara.
+                        </p>
+
+                        <p>
+                            Over the past three decades, the hotel has built a reputation for its true Nepali
+                            hospitality, quality customer service and popular luxury.
+                        </p>
+
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt
+                            ut labore et dolore magna aliqua.
+                        </p>
+                    </div>
+
+
+                    <!-- Block 2 -->
+                    <div class="content-block">
+                        <span class="small-title">OUR VALUES</span>
+                        <h2>Excellence in Services & Foods</h2>
+
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisque faucibus ex sapien vitae
+                            pellentesque sem placerat.
+                        </p>
+
+                        <p>
+                            Lorem ipsum dolor sit general more content to create scrolling effect. Repeat paragraph
+                            to allow vertical scrolling.
+                        </p>
+
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisque faucibus ex sapien vitae
+                            pellentesque sem placerat.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- hospitality section ends -->
+
+
+
+    <!-- carousel section -->
+    <section class="image-slider-section">
+        <div class="px-lg-5 mx-lg-5">
+
+            <div class="owl-carousel image-slider">
+
+                <div class="img-item tall">
+                    <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe" alt="">
+                </div>
+
+                <div class="img-item">
+                    <img src="https://images.unsplash.com/photo-1769466325449-d53fc11dad20?q=80&w=1293&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="">
+                </div>
+
+                <div class="img-item">
+                    <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511" alt="">
+                </div>
+
+                <div class="img-item tall">
+                    <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688" alt="">
+                </div>
+
+                <div class="img-item">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="">
+                </div>
+
+                <div class="img-item">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="">
+                </div>
+
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="slider-progress-wrap">
+                <div class="slider-progress-gray">
+                    <div class="slider-progress-black"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- carousel section ends -->
+
+
+
+    <!-- dining section -->
+    <section class="dining-section">
+
+        <div class="container">
+
+            <!-- Header -->
+            <div class="dining-header text-center">
+                <h2>DINING at BARAHI</h2>
+                <span>Luxury Dining Experience</span>
+            </div>
+
+
+            <div class="row dining-wrapper gx-lg-5">
+
+                <!-- ================= LEFT COLUMN ================= -->
+                <div class="col-lg-6 dining-col">
+
+                    <!-- BIG IMAGE -->
+                    <div class="d-img big">
+                        <img
+                            src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1400&q=80">
+                    </div>
+
+                    <!-- TEXT -->
+                    <div class="d-text">
+                        <h6>OUR FOODS</h6>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna aliqua. Ut enim ad minim veniam.
+                        </p>
+                    </div>
+
+                    <!-- BIG IMAGE -->
+                    <div class="d-img big">
+                        <img
+                            src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1400&q=80">
+                    </div>
+
+                </div>
+
+
+
+                <!-- ================= RIGHT COLUMN ================= -->
+                <div class="col-lg-6 dining-col">
+
+                    <!-- SMALL IMAGE -->
+                    <div class="d-img small">
+                        <img
+                            src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=80">
+                    </div>
+
+                    <!-- TEXT -->
+                    <div class="d-text">
+                        <h6>OUR CHEF'S</h6>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna aliqua.
+                        </p>
+                    </div>
+
+                    <!-- BIG IMAGE -->
+                    <div class="d-img big">
+                        <img
+                            src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=1400&q=80">
+                    </div>
+
+                    <!-- TEXT -->
+                    <div class="d-text">
+                        <h6>OUR AMBIANCE</h6>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna aliqua.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <!-- dining section ends -->
+
+
+
+    <!-- package section -->
+    <section class="packages-section">
+        <div class="container text-center">
+            <h2 class="section-title">PACKAGES</h2>
+            <p class="section-desc">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua.
+            </p>
+        </div>
+
+        <div class="packages-wrapper position-relative">
+
+            <div class="package-nav package-prev">
+                <div class="arrow-head"></div>
+                <div class="arrow-line"></div>
+            </div>
+
+            <div class="package-nav package-next">
+                <div class="arrow-line"></div>
+                <div class="arrow-head"></div>
+            </div>
+
+
+            <div class="owl-carousel packages-carousel">
+
+                <!-- PACKAGE 1 -->
+                <div class="package-item">
+                    <div class="package-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Chitwan Safari">
+
+                        <div class="package-info-card">
+                            <div>Location: Chitwan National Park, Nepal</div>
+                            <div>Best Season: October to March</div>
+                            <div>Duration: 5 Nights / 6 Days</div>
+                            <div>Starts From: USD 3,250</div>
+                        </div>
+                    </div>
+
+                    <div class="package-content">
+                        <h3>Chitwan Jungle Safari Package</h3>
+                        <p>
+                            Experience thrilling jungle safaris, wildlife encounters, and luxury stays in Nepal’s most
+                            famous national park.
+                        </p>
+
+                        <a href="#" class="view-details-btn">
+                            View Details
+                            <span class="underline"></span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- PACKAGE 2 -->
+                <div class="package-item">
+                    <div class="package-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Annapurna Trek">
+
+                        <div class="package-info-card">
+                            <div>Location: Annapurna Region, Nepal</div>
+                            <div>Best Season: March to May</div>
+                            <div>Duration: 9 Nights / 10 Days</div>
+                            <div>Starts From: USD 2,100</div>
+                        </div>
+                    </div>
+
+                    <div class="package-content">
+                        <h3>Annapurna Base Camp Trek</h3>
+                        <p>
+                            Trek through breathtaking Himalayan landscapes, traditional villages, and reach the
+                            legendary Annapurna Base Camp.
+                        </p>
+
+                        <a href="#" class="view-details-btn">
+                            View Details
+                            <span class="underline"></span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- PACKAGE 3 -->
+                <div class="package-item">
+                    <div class="package-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1544735716-6d1c0c6a9d44" alt="Pokhara Luxury">
+
+                        <div class="package-info-card">
+                            <div>Location: Pokhara, Nepal</div>
+                            <div>Best Season: September to April</div>
+                            <div>Duration: 3 Nights / 4 Days</div>
+                            <div>Starts From: USD 1,250</div>
+                        </div>
+                    </div>
+
+                    <div class="package-content">
+                        <h3>Pokhara Luxury Retreat</h3>
+                        <p>
+                            Relax by Phewa Lake, enjoy mountain views, spa treatments, and premium accommodation in
+                            Nepal’s most scenic city.
+                        </p>
+
+                        <a href="#" class="view-details-btn">
+                            View Details
+                            <span class="underline"></span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- PACKAGE 4 -->
+                <div class="package-item">
+                    <div class="package-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1528127269322-539801943592" alt="Everest Scenic">
+
+                        <div class="package-info-card">
+                            <div>Location: Everest Region, Nepal</div>
+                            <div>Best Season: April to June</div>
+                            <div>Duration: 6 Nights / 7 Days</div>
+                            <div>Starts From: USD 4,800</div>
+                        </div>
+                    </div>
+
+                    <div class="package-content">
+                        <h3>Everest Scenic Experience</h3>
+                        <p>
+                            Fly close to Mount Everest, explore Sherpa culture, and enjoy luxury lodges with panoramic
+                            Himalayan views.
+                        </p>
+
+                        <a href="#" class="view-details-btn">
+                            View Details
+                            <span class="underline"></span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- DECORATIVE BG IMAGE -->
+            <div class="package-bg-art"></div>
+
+        </div>
+    </section>
+    <!-- package section ends -->
+
+
+    <!-- reviews section -->
+    <section class="reviews-section">
+        <div class="container text-center">
+
+            <div class="owl-carousel reviews-carousel">
+
+                <!-- REVIEW 1 -->
+                <div class="review-item">
+                    <div class="review-stars">
+                        ★ ★ ★ ★ ★
+                    </div>
+
+                    <p class="review-text">
+                        I loved the breakfast buffet, the space in the lobby, outside seating was nice, especially in
+                        the sun. The beds were comfortable. I enjoyed housekeeping making our beds every day and offered
+                        fresh towels whenever we needed.
+                    </p>
+
+                    <p class="review-highlight">
+                        The staffs were exceptional!
+                    </p>
+
+                    <div class="review-user">
+                        <img src="https://static.tacdn.com/img2/brand_refresh/Tripadvisor_logoset_solid_green.svg"
+                            alt="TripAdvisor">
+                        <span>Salman K</span>
+                    </div>
+                </div>
+
+                <!-- REVIEW 2 -->
+                <div class="review-item">
+                    <div class="review-stars">★ ★ ★ ★ ★</div>
+                    <p class="review-text">
+                        One of the best hotel experiences we’ve had in Nepal. The views, the service, and the attention
+                        to detail were outstanding.
+                    </p>
+                    <p class="review-highlight">Would definitely come back again.</p>
+                    <div class="review-user">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Google_Maps_icon.svg"
+                            alt="Google">
+                        <span>Ramesh P</span>
+                    </div>
+                </div>
+
+                <!-- REVIEW 3 -->
+                <div class="review-item">
+                    <div class="review-stars">★ ★ ★ ★ ★</div>
+                    <p class="review-text">
+                        Beautiful property with calm surroundings. The rooms were spotless and the food was delicious.
+                    </p>
+                    <p class="review-highlight">Perfect place to relax.</p>
+                    <div class="review-user">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Facebook_icon.svg" alt="Facebook">
+                        <span>Anita S</span>
+                    </div>
+                </div>
+
+                <!-- REVIEW 4 -->
+                <div class="review-item">
+                    <div class="review-stars">★ ★ ★ ★ ☆</div>
+                    <p class="review-text">
+                        Very comfortable stay with friendly staff. The location is peaceful and ideal for a getaway.
+                    </p>
+                    <p class="review-highlight">Highly recommended.</p>
+                    <div class="review-user">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Instagram_logo_2022.svg"
+                            alt="Instagram">
+                        <span>Michael T</span>
+                    </div>
+                </div>
+
+                <!-- REVIEW 5 -->
+                <div class="review-item">
+                    <div class="review-stars">★ ★ ★ ★ ★</div>
+                    <p class="review-text">
+                        Exceptional hospitality and beautiful ambiance. Everything felt premium and thoughtfully
+                        designed.
+                    </p>
+                    <p class="review-highlight">Five star experience!</p>
+                    <div class="review-user">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Booking.com_icon.svg"
+                            alt="Booking">
+                        <span>Sophia L</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="review-progress-wrap">
+                <div class="review-progress-gray">
+                    <div class="review-progress-black"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- reviews section ends -->
+
+
+
+    <!-- maps section -->
+    <section class="map-section">
+
+        <div class="container">
+
+            <h2 class="map-title">GETTING HERE</h2>
+
+            <!-- Toggle -->
+            <div class="map-toggle">
+                <button class="toggle-btn active" data-target="customMap">Our Map</button>
+                <button class="toggle-btn" data-target="googleMap">Google Map</button>
+            </div>
+
+            <!-- Map Wrapper -->
+            <div class="map-wrapper">
+
+                <!-- Our Image Map -->
+                <div class="map-layer active" id="customMap">
+                    <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=1600&auto=format&fit=crop"
+                        alt="Custom Map">
+                </div>
+
+                <!-- Google Map -->
+                <div class="map-layer" id="googleMap">
+                    <iframe src="https://www.google.com/maps?q=Phewa+Lake+Pokhara+to+Hotel+Barahi+Pokhara&output=embed"
+                        loading="lazy">
+                    </iframe>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <!-- maps section ends -->
+
+
+
+
+    <!-- footer -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <!-- TOP -->
+            <div class="footer-top">
+                <div class="footer-logo">
+                    <img src="./img/footer logo.png" alt="">
+                </div>
+
+                <a href="#" class="explore-link">
+                    Explore Us <span class="arrow">↗</span>
+                </a>
+            </div>
+
+            <hr class="footer-line">
+
+
+            <!-- CONTENT -->
+            <div class="footer-content">
+
+                <!-- SOCIAL (3x2 grid now) -->
+                <div class="footer-col social">
+                    <div class="icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+
+                <!-- HOTELS (middle col 1 — translate) -->
+                <div class="footer-col translate-col">
+                    <ul>
+                        <li><a href="#">Hotel Barahi Pokhara</a></li>
+                        <li><a href="#">Barahi Jungle Lodge</a></li>
+                        <li><a href="#">Sarangkot Mountain Lodge</a></li>
+                        <li><a href="#">Aabas Pokhara</a></li>
+                        <li><a href="#">Hotel Barahi Kathmandu</a></li>
+                        <li class="inquire"><a href="#">INQUIRE NOW</a></li>
+                    </ul>
+                </div>
+
+
+                <!-- LINKS (middle col 2 — translate) -->
+                <div class="footer-col translate-col">
+                    <ul>
+                        <li><a href="#">Rooms</a></li>
+                        <li><a href="#">Dining</a></li>
+                        <li><a href="#">Experiences</a></li>
+                        <li><a href="#">Packages</a></li>
+                        <li><a href="#">Blogs</a></li>
+                        <li><a href="#">Contacts</a></li>
+                    </ul>
+                </div>
+
+
+                <!-- CONTACT -->
+                <div class="footer-col">
+                    <p><a href="#">Kathmandu Sales Office: (Active: 9.30AM - 6.00PM) NPT</a></p>
+                    <p><a href="#">+977-01-4511113, 4529820</a></p>
+                    <p><a href="#">+977 9851331247</a></p>
+                    <p><a href="#">ota@barahi.com<br>online@barahi.com</a></p>
+                </div>
+
+            </div>
+
+
+            <!-- LOGOS -->
+            <div class="footer-logos">
+                <img src="./img/footer img1.png" />
+                <img src="./img/footer img2.png" />
+                <img src="./img/footer img3.png" />
+                <img src="./img/footer img4.png" />
+                <img src="./img/footer img5.png" />
+            </div>
+
+            <p class="copyright">
+                © 2026 Barahi Hospitality and Leisure. All rights reserved. Website by Longtail e-media.
+            </p>
+
+        </div>
+    </footer>
+    <!-- footer ends -->
+
+
+
+
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <!-- jquery -->
+
+    <!-- bootstrap -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+    <!-- bootstrap -->
+
+    <!-- OWL JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <!-- OWL JS -->
+
+    <!-- AOS js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <!-- AOS js -->
+
+
+    <!-- sticky nav -->
+    <script>
+        let lastScrollTop = 0;
+        const stickyNav = document.querySelector('.sticky-nav');
+
+        window.addEventListener('scroll', function () {
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+            if (scrollTop > 700 && scrollTop < lastScrollTop) {
+                stickyNav.classList.add('show');
+            } else {
+                stickyNav.classList.remove('show');
+            }
+
+            lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+        });
+
+
+
+        // rooms owl
+        var owl = $('.rooms-carousel');
+
+        owl.owlCarousel({
+            items: 1,
+            loop: false,
+            dots: false,
+            nav: false
+        });
+
+        const updateNav = () => {
+            const index = owl.find('.owl-item.active').index();
+            const total = owl.find('.owl-item').length;
+
+            $('.room-nav.prev').toggle(index !== 0);
+            $('.room-nav.next').toggle(index !== total - 1);
+        };
+
+        updateNav();
+
+        $('.room-nav.next').click(() => owl.trigger('next.owl.carousel'));
+        $('.room-nav.prev').click(() => owl.trigger('prev.owl.carousel'));
+
+        owl.on('changed.owl.carousel', updateNav);
+
+
+
+
+        // image slider
+        var $slider = $('.image-slider');
+        var totalItems = $slider.find('.img-item').length;
+        var visibleItems = 4;
+
+        $slider.owlCarousel({
+            loop: true,
+            margin: 40,
+            autoplay: true,
+            autoplayTimeout: 3500,
+            autoplayHoverPause: true,
+            smartSpeed: 800,
+            dots: false,
+            nav: false,
+            responsive: {
+                0: { items: 1 },
+                576: { items: 2 },
+                992: { items: 4 }
+            }
+        });
+
+        $slider.on('changed.owl.carousel', function (event) {
+            var index = event.item.index - event.relatedTarget._clones.length / 2;
+            if (index < 0) index = totalItems + index;
+            index = index % totalItems;
+
+            var maxShift = $('.slider-progress-gray').width() - $('.slider-progress-black').width();
+            var step = maxShift / (totalItems - 1);
+            var leftPos = step * index;
+
+            $('.slider-progress-black').css('left', leftPos + 'px');
+
+
+        });
+
+
+
+        // package
+        var $pkg = $('.packages-carousel');
+
+        $pkg.owlCarousel({
+            items: 1,
+            loop: false,
+            margin: 0,
+            dots: false,
+            nav: false,
+            smartSpeed: 800
+        });
+
+        // Custom arrows
+        $('.package-next').click(function () {
+            $pkg.trigger('next.owl.carousel');
+        });
+
+        $('.package-prev').click(function () {
+            $pkg.trigger('prev.owl.carousel');
+        });
+
+        // Hide/Show arrows based on position
+        $pkg.on('changed.owl.carousel', function (e) {
+            var idx = e.item.index;
+            var count = e.item.count;
+
+            if (idx === 0) {
+                $('.package-prev').hide();
+            } else {
+                $('.package-prev').show();
+            }
+
+            if (idx === count - 1) {
+                $('.package-next').hide();
+            } else {
+                $('.package-next').show();
+            }
+        });
+
+        // Initial state
+        $('.package-prev').hide();
+
+
+
+
+
+        // reviews
+        var $reviews = $('.reviews-carousel');
+        var totalReviews = $reviews.find('.review-item').length;
+
+        $reviews.owlCarousel({
+            items: 1,
+            loop: true,
+            autoplay: true,
+            autoplayTimeout: 4500,
+            smartSpeed: 800,
+            dots: false,
+            nav: false
+        });
+
+        $reviews.on('changed.owl.carousel', function (event) {
+            var index = event.item.index - event.relatedTarget._clones.length / 2;
+            if (index < 0) index = totalReviews + index;
+            index = index % totalReviews;
+
+            var maxShift = $('.review-progress-gray').width() - $('.review-progress-black').width();
+            var step = maxShift / (totalReviews - 1);
+            var leftPos = step * index;
+
+            $('.review-progress-black').css('left', leftPos + 'px');
+        });
+
+
+
+        // maps
+        const buttons = document.querySelectorAll(".toggle-btn");
+        const layers = document.querySelectorAll(".map-layer");
+
+        buttons.forEach(btn => {
+            btn.addEventListener("click", () => {
+
+                // remove active
+                buttons.forEach(b => b.classList.remove("active"));
+                layers.forEach(l => l.classList.remove("active"));
+
+                // activate
+                btn.classList.add("active");
+                document.getElementById(btn.dataset.target).classList.add("active");
+            });
+        });
+
+
+
+    </script>
+
+
+
+
+
+
+</body>
+
+</html>
